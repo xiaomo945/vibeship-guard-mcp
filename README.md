@@ -1,0 +1,28 @@
+# VibeShip Guard: MCP, CLAUDE.md & Supabase RLS Auditor (`vibeship-guard-mcp`)
+
+100% **local, zero-upload** IDE security & token-efficiency auditor for **VS Code**, **Cursor**, **Windsurf**, and **Claude Code** engineers.
+
+## Free Local Workspace Scanner (Included Out of the Box)
+
+Click the **VibeShip Guard** sidebar icon or run `VibeShip: Scan Workspace (RLS, MCP, CLAUDE.md, .env)` from the Command Palette:
+
+- **Supabase & Postgres RLS Auditor (`*.sql`)**: Flags tables missing `ENABLE ROW LEVEL SECURITY`, wide-open `USING (true)` / `WITH CHECK (true)` policies, overly broad `GRANT ALL ... TO anon/public`, and `SECURITY DEFINER` pitfalls.
+- **MCP Config Least-Privilege & SSRF Guard (`.mcp.json` / `mcp.json` / `claude_desktop_config.json`)**: Detects root filesystem mounts (`/` / `C:\`), hardcoded secrets inside `env`, unpinned `npx -y`, cloud-metadata/loopback SSRF URIs, and idle MCP tool-schema token taxes (`~2,200` tokens/server).
+- **Prompt Context & Secret Leak Scanner (`CLAUDE.md`, `.cursorrules`, `.env`)**: Spots exposed Anthropic/OpenAI/Supabase `service_role`/GitHub/AWS/Slack credentials and oversized `CLAUDE.md` instruction bloat inflating every turn.
+
+## Pro Remediation Export (100% Offline Ed25519 Unlock)
+
+Unlock Pro exports with a one-time offline Ed25519 license key (**`VB1` $49** VibeShip Guard Pro or **`BP1` $149** All-Access B2B Suite Pass — zero recurring subscriptions, verified completely offline via built-in Ed25519 cryptography):
+
+- **Hardened RLS Migration SQL (`hardened_rls_migration.sql`)**: Replaces `USING (true)` and `anon` grants with strict `(SELECT auth.uid())` owner isolation policies.
+- **Slimmed Context File (`CLAUDE.slim.md`)**: Strips redundant trace logs and inline secrets to shrink ghost token taxes.
+- **PreToolUse Secret Exfiltration Guard Hook (`.claude/hooks/block-secret-exfil.sh` + `.claude/settings.hooks.json`)**: Blocks risky shell commands and key exfiltration locally before execution.
+- **Executive Audit Summary (`VIBESHIP_AUDIT_REPORT.md`)**: Clean table of every finding and monthly token cost projection.
+
+Get your offline Pro key or explore our browser-local companion tool:
+- Browser-Local VibeShip Auditor: https://tryouraitools.com/tools/vibecheck-rls-claude-audit/
+- Full Offline B2B Suite (`BP1` / `VB1`): https://tryouraitools.com/kit/
+
+## Privacy Guarantee
+
+All file scanning, token math, remediation file generation, and Ed25519 license verification run **100% locally inside your IDE**. No source code, SQL schemas, prompts, or `.env` files ever leave your machine.

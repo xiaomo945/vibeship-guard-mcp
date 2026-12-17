@@ -1,0 +1,73 @@
+{
+  "name": "vibeship-guard-mcp",
+  "displayName": "VibeShip Guard: MCP, CLAUDE.md & Supabase RLS Auditor",
+  "description": "100% offline local security & ghost token tax scanner for Claude Code, Cursor, Windsurf, .mcp.json, .env secrets, and Supabase RLS SQL migrations.",
+  "version": "1.0.0",
+  "publisher": "flyinghippo",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xiaomo945/vibeship-guard-mcp.git"
+  },
+  "homepage": "https://tryouraitools.com/tools/vibecheck-rls-claude-audit/",
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Linters",
+    "Testing",
+    "Other"
+  ],
+  "keywords": [
+    "claude code",
+    "mcp",
+    "cursor",
+    "supabase rls",
+    "token cost"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./src/extension.js",
+  "scripts": {
+    "test": "node --test tests/test_extension.mjs"
+  },
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "vibeship-guard",
+          "title": "VibeShip Guard",
+          "icon": "media/sidebar-icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "vibeship-guard": [
+        {
+          "id": "vibeshipGuardView",
+          "name": "Workspace Audit & Pro License"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "vibeshipGuard.scanWorkspace",
+        "title": "VibeShip: Scan Workspace (RLS, MCP, CLAUDE.md, .env)"
+      },
+      {
+        "command": "vibeshipGuard.exportProFixes",
+        "title": "VibeShip Pro: Export Hardened RLS SQL, Slim CLAUDE.md & Hooks"
+      },
+      {
+        "command": "vibeshipGuard.activateLicense",
+        "title": "VibeShip: Activate Offline License Key (VB1 / BP1)"
+      },
+      {
+        "command": "vibeshipGuard.clearLicense",
+        "title": "VibeShip: Clear Saved License Key"
+      }
+    ]
+  }
+}
