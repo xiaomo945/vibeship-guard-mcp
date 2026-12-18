@@ -3,7 +3,7 @@
 100% **local, zero-upload** IDE security & token-efficiency auditor for **VS Code**, **Cursor**, **Windsurf**, and **Claude Code** engineers.
 
 - **Free Browser Companion**: [VibeCheck RLS & CLAUDE.md Auditor](https://tryouraitools.com/tools/vibecheck-rls-claude-audit/) · [Compliance & Security Hub](https://tryouraitools.com/kit/)
-- **Offline Pro Kits (One-Time License)**: [Claude Code & Multi-Agent Token Cost Guardrail Kit ($49)](https://9062378722276.gumroad.com/l/claude-code-token-cost-guardrail-kit) · [Enterprise Agentic Ops & MCP Security Kit ($99)](https://9062378722276.gumroad.com/l/enterprise-agentic-ops-mcp-security-kit)
+- **Offline Pro Kits (One-Time License)**: [**Buy `VB1` VibeShip Guard Pro (`$49` Creem)**](https://www.creem.io/product/prod_4jslo9QjLAJehF1jED0zLv) · [**Buy `BP1` All-Access B2B Suite (`$149` Creem)**](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG) · [Claude Code & Multi-Agent Token Cost Guardrail Kit ($49 Gumroad)](https://9062378722276.gumroad.com/l/claude-code-token-cost-guardrail-kit) · [Enterprise Agentic Ops & MCP Security Kit ($99 Gumroad)](https://9062378722276.gumroad.com/l/enterprise-agentic-ops-mcp-security-kit)
 
 ## Free Local Workspace Scanner (Included Out of the Box)
 
