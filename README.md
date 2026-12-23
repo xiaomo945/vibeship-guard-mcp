@@ -1,5 +1,11 @@
 # VibeShip Guard: MCP, CLAUDE.md & Supabase RLS Auditor (`vibeship-guard-mcp`)
 
+<!-- TOP_CHECKOUT_BAR_V1 -->
+> **Try Live in 3 Seconds (Zero Login Edge API):** `curl -sS https://einvoice-api.tryouraitools.com/health` | [Compliance & Security Guardrail Vaults](https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme_top&utm_campaign=vibeship-guard-mcp)
+> **1-Click Pro Upgrades (Instant Creem Checkout):** [**$9 Starter Pack (DK0)**](https://www.creem.io/product/prod_4PLpRylHKkJvatLkeJQiUX) | [**$29 AI Coding & MCP Security Kit (DK2)**](https://www.creem.io/product/prod_5or1U6xB7Pn5ALv1tTRQFR?discount_code=EARLY2027) | [**$499/yr Agency Pro (All Vaults + Scale API)**](https://www.creem.io/product/prod_2F40OK7wnPEyt60UpleMal)
+<!-- /TOP_CHECKOUT_BAR_V1 -->
+
+
 100% **local, zero-upload** IDE security & token-efficiency auditor for **VS Code**, **Cursor**, **Windsurf**, and **Claude Code** engineers.
 
 - **Free Browser Companion**: [VibeCheck RLS & CLAUDE.md Auditor](https://tryouraitools.com/tools/vibecheck-rls-claude-audit/) · [Compliance & Security Hub](https://tryouraitools.com/kit/)
