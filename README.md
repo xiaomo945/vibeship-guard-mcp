@@ -1,4 +1,6 @@
 # VibeShip Guard: MCP, CLAUDE.md & Supabase RLS Auditor (`vibeship-guard-mcp`)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-xiaomo945-vibeship-guard-mcp-0f5d913d/badge.svg)](https://www.tensorblock.co/mcp/servers/github-xiaomo945-vibeship-guard-mcp-0f5d913d)
+
 
 <!-- TOP_CHECKOUT_BAR_V1 -->
 > **Try Live in 3 Seconds (Zero Login Edge API):** `curl -sS https://einvoice-api.tryouraitools.com/health` | [Compliance & Security Guardrail Vaults](https://tryouraitools.com/kit/?utm_source=github&utm_medium=readme_top&utm_campaign=vibeship-guard-mcp)
