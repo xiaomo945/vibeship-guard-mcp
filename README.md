@@ -25,7 +25,7 @@ Click the **VibeShip Guard** sidebar icon or run `VibeShip: Scan Workspace (RLS,
 
 ## Pro Remediation Export (100% Offline Ed25519 Unlock)
 
-Unlock Pro exports with a one-time offline Ed25519 license key (**`VB1` $49** VibeShip Guard Pro or **`BP1` $149** All-Access B2B Suite Pass — zero recurring subscriptions, verified completely offline via built-in Ed25519 cryptography):
+Unlock Pro exports with a one-time offline Ed25519 license key (**`VB1` $49** VibeShip Guard Pro or **`BP1` $149** All-Access B2B Suite Pass: zero recurring subscriptions, verified completely offline via built-in Ed25519 cryptography):
 
 - **Hardened RLS Migration SQL (`hardened_rls_migration.sql`)**: Replaces `USING (true)` and `anon` grants with strict `(SELECT auth.uid())` owner isolation policies.
 - **Slimmed Context File (`CLAUDE.slim.md`)**: Strips redundant trace logs and inline secrets to shrink ghost token taxes.
